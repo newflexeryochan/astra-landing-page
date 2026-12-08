@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ASTRA · 수능 수학 콘텐츠 제작</title>
+  <meta name="description" content="ASTRA는 수능 수학 콘텐츠의 기획, 출제, 검수, 납품까지 하나의 흐름으로 제작합니다.">
+  <meta name="theme-color" content="#071226">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ASTRA · 수능 수학 콘텐츠 제작">
+  <meta property="og:description" content="ASTRA는 수능 수학 콘텐츠의 기획, 출제, 검수, 납품까지 하나의 흐름으로 제작합니다.">
+  <meta property="og:image" content="assets/logo.svg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="enhancements.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header is-on-dark" id="site-header">
+    <div class="header-shell">
+      <a class="brand" href="#hero" aria-label="ASTRA 홈으로">
+        <img class="brand-logo brand-logo--dark" src="assets/logo.svg" alt="ASTRA" width="121" height="29">
+        <img class="brand-logo brand-logo--light" src="assets/logo-light.svg" alt="" aria-hidden="true" width="121" height="29">
+      </a>
+      <nav class="global-nav" aria-label="주 메뉴">
+        <a class="nav-link is-active" href="#hero" data-view-link="service" aria-current="page">Our Service</a>
+        <a class="nav-link" href="#recruit" data-view-link="recruit">Recruit</a>
+        <a class="nav-link" href="#notice" data-view-link="notice">Notice</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-inquiry" href="#contact">제작 문의 <span class="cta-arrow" aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">메뉴</button>
+      </div>
+      <div class="scroll-meter" aria-hidden="true"><span id="scroll-progress"></span></div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#hero" data-view-link="service" aria-current="page">Our Service</a>
+      <a href="#recruit" data-view-link="recruit">Recruit</a>
+      <a href="#notice" data-view-link="notice">Notice</a>
+      <a href="#contact">제작 문의</a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+   <div class="view view--service is-active" data-view="service">
+    <section class="hero" id="hero" data-theme="dark" aria-labelledby="hero-title">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="hero-beam"></div>
+        <div class="hero-dots"></div>
+        <div class="hero-grid"></div>
+        <div class="hero-glow"></div>
+        <div class="hero-spotlight"></div>
+      </div>
+
+      <div class="shell hero-inner">
+        <p class="hero-eyebrow" data-hero-anim="0">ASTRA <span>/</span> 수능 수학 콘텐츠 제작</p>
+        <h1 id="hero-title" data-hero-anim="1">수학 콘텐츠의 <br class="mobile-break">새로운 기준,<br><span class="hero-brand-accent">ASTRA</span></h1>
+        <p class="hero-lede" data-hero-anim="2">대형 3사 콘텐츠팀 출신 경력자로 구성된 전문가들과 <br class="desktop-break">독자적 AI 기술을 더해 수학 콘텐츠를 제작합니다.</p>
+        <div class="hero-cta-wrap" data-hero-anim="3">
+          <a class="hero-cta" href="#why">AD ASTRA <span class="cta-arrow cta-arrow--down" aria-hidden="true">↓</span></a>
+        </div>
+        <p class="hero-slogan" data-hero-anim="4">Be the next, ad astra</p>
+      </div>
+
+      <div class="hero-orb" id="hero-orb" aria-hidden="true">
+        <svg viewBox="0 0 360 360" role="presentation">
+          <defs>
+            <radialGradient id="orbGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0" stop-color="#4A78FF" stop-opacity=".62"/>
+              <stop offset=".55" stop-color="#2F5BFF" stop-opacity=".18"/>
+              <stop offset="1" stop-color="#2F5BFF" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="orbRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#E4ECFF" stop-opacity=".8"/>
+              <stop offset="50%" stop-color="#6A93FF" stop-opacity=".2"/>
+              <stop offset="100%" stop-color="#9EB7EE" stop-opacity=".7"/>
+            </linearGradient>
+            <filter id="orbBlur" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="24"/>
+            </filter>
+          </defs>
+          <circle cx="180" cy="180" r="176" fill="url(#orbGlow)" filter="url(#orbBlur)"/>
+          <g class="orb-ring orb-ring--outer">
+            <circle cx="180" cy="180" r="152" fill="none" stroke="url(#orbRingGrad)" stroke-width="1"/>
+            <circle cx="180" cy="180" r="152" fill="none" stroke="#D5E3FF" stroke-opacity=".62" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 15"/>
+          </g>
+          <g class="orb-ring orb-ring--inner">
+            <circle cx="180" cy="180" r="120" fill="none" stroke="#9EB7EE" stroke-opacity=".35"/>
+            <circle cx="180" cy="60" r="3.5" fill="#FFFFFF"/>
+            <circle cx="300" cy="180" r="2.5" fill="#9EB7EE"/>
+          </g>
+          <g stroke="#9EB7EE" stroke-opacity=".24">
+            <path d="M180 180L60 90M180 180L300 100M180 180L305 250M180 180L70 270"/>
+          </g>
+          <g fill="#D5E3FF">
+            <circle cx="60" cy="90" r="3"/><circle cx="300" cy="100" r="3"/>
+            <circle cx="305" cy="250" r="3"/><circle cx="70" cy="270" r="3"/>
+          </g>
+          <g transform="translate(132 132) scale(3)">
+            <path d="M3.51282 5.67456L5.40434 3.78304H20.2663L28.1026 15.4024L24.0493 20.5365L17.5641 11.3491H11.0789V21.0769H3.51282V5.67456Z" fill="#FFFFFF"/>
+            <path d="M28.9132 26.7515L27.0217 28.643H12.1598L4.32347 17.0237L8.37673 11.8895L14.8619 21.0769H21.3471V11.3491H28.9132V26.7515Z" fill="#9EB7EE"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="why" id="why" data-theme="light" aria-labelledby="why-title">
+      <div class="shell why-inner">
+        <div class="section-head" data-reveal>
+          <p class="section-kicker">Our Vision</p>
+          <h2 id="why-title">항상 콘텐츠를 고민해 온 전문가들이, <br class="desktop-break">AI 기술과 만나 내놓은 새로운 기준.</h2>
+          <p class="why-sub">왜 ASTRA일까요?</p>
+        </div>
+
+        <div class="vision-canvas" id="vision-canvas" data-active-step="2" data-reveal>
+          <div class="vision-ambient" aria-hidden="true"></div>
+          <div class="vision-grid-overlay" aria-hidden="true"></div>
+
+          <ol class="vision-flow" aria-label="From Human에서 By AI를 거쳐 To ASTRA로 이어지는 비전 흐름">
+            <li class="vision-stage is-reached" data-vision-step="0">
+              <button class="vision-trigger" type="button" aria-pressed="false" data-vision-btn="0">
+                <div class="vision-node-row">
+                  <span class="vision-node" aria-hidden="true">
+                    <span class="vision-node-ring"></span>
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                      <circle cx="12" cy="8.5" r="3.2" stroke="currentColor" stroke-width="1.7"/>
+                      <path d="M5.8 18.5c.8-3 3.2-4.8 6.2-4.8s5.4 1.8 6.2 4.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                    </svg>
+                  </span>
+                  <span class="vision-step-tag">01</span>
+                  <span class="vision-connector" aria-hidden="true">
+                    <span class="vision-connector-line"></span>
+                    <svg class="vision-connector-arrow" viewBox="0 0 20 20" width="18" height="18" fill="none">
+                      <path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </div>
+                <div class="vision-copy">
+                  <h3>From Human</h3>
+                  <p>항상 콘텐츠를 고민해 온 사람들로부터 시작해,</p>
+                </div>
+              </button>
+            </li>
+
+            <li class="vision-stage is-reached" data-vision-step="1">
+              <button class="vision-trigger" type="button" aria-pressed="false" data-vision-btn="1">
+                <div class="vision-node-row">
+                  <span class="vision-node" aria-hidden="true">
+                    <span class="vision-node-ring"></span>
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                      <circle cx="12" cy="12" r="2.8" stroke="currentColor" stroke-width="1.7"/>
+                      <path d="M12 4.5v3.2M12 16.3v3.2M4.5 12h3.2M16.3 12h3.2M6.7 6.7l2.3 2.3M15 15l2.3 2.3M17.3 6.7L15 9M9 15l-2.3 2.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                    </svg>
+                  </span>
+                  <span class="vision-step-tag">02</span>
+                  <span class="vision-connector" aria-hidden="true">
+                    <span class="vision-connector-line"></span>
+                    <svg class="vision-connector-arrow" viewBox="0 0 20 20" width="18" height="18" fill="none">
+                      <path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </div>
+                <div class="vision-copy">
+                  <h3>By AI</h3>
+                  <p>독자적 데이터 분석 기술과 AI를 만나,</p>
+                </div>
+              </button>
+            </li>
+
+            <li class="vision-stage is-reached is-current" data-vision-step="2">
+              <button class="vision-trigger" type="button" aria-pressed="true" data-vision-btn="2">
+                <div class="vision-node-row">
+                  <span class="vision-node vision-node--destination" aria-hidden="true">
+                    <span class="vision-node-ring"></span>
+                    <svg viewBox="0 0 32 32" width="20" height="20" fill="none">
+                      <path d="M3.5 5.7L5.4 3.8H20.3L28.1 15.4L24.0 20.5L17.6 11.3H11.1V21.1H3.5V5.7Z" fill="#FFFFFF"/>
+                      <path d="M28.9 26.8L27.0 28.6H12.2L4.3 17.0L8.4 11.9L14.9 21.1H21.3V11.3H28.9V26.8Z" fill="#9EB7EE"/>
+                    </svg>
+                  </span>
+                  <span class="vision-step-tag vision-step-tag--final">03</span>
+                </div>
+                <div class="vision-copy">
+                  <h3>To ASTRA</h3>
+                  <p>수학 콘텐츠의 새 기준을 만들어갑니다.</p>
+                </div>
+              </button>
+            </li>
+          </ol>
+
+          <div class="vision-flow-footer" aria-hidden="true">
+            <span class="vision-crumb is-lit" data-crumb="0">From Human</span>
+            <span class="vision-crumb-arrow is-lit" data-crumb-arrow="0">→</span>
+            <span class="vision-crumb is-lit" data-crumb="1">By AI</span>
+            <span class="vision-crumb-arrow is-lit" data-crumb-arrow="1">→</span>
+            <span class="vision-crumb is-lit is-destination" data-crumb="2">To ASTRA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="craft" id="craft" data-theme="light" aria-label="Create Contents">
+      <div class="shell">
+        <div class="craft-header" data-reveal>
+          <span class="pill pill-light">CREATE CONTENTS</span>
+        </div>
+
+        <div class="craft-rows">
+          <article class="craft-row craft-card--insight" data-spotlight data-reveal style="--reveal-delay: 0ms;">
+            <div class="craft-copy">
+              <span class="craft-index" aria-hidden="true">01</span>
+              <h3>Insight</h3>
+              <p>ASTRA는 대형 콘텐츠팀 출신의 교육 콘텐츠 전문가들의 교육 콘텐츠에 대한 이해와 경험을 바탕으로 하고 있습니다.</p>
+              <p>강사, 학원, 학생들에게 각각 필요한 지점을 알고 ‘좋은 콘텐츠’란 어떤 것인지 아는 사람들이 모였습니다.</p>
+            </div>
+            <div class="diagram" aria-hidden="true">
+              <svg viewBox="0 0 588 263" role="presentation">
+                <defs>
+                  <linearGradient id="insightBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F8FAFF"/><stop offset="1" stop-color="#E7EDFB"/></linearGradient>
+                  <filter id="insightGlow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="34"/></filter>
+                  <filter id="insightShadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#0A1730" flood-opacity=".1"/></filter>
+                </defs>
+                <rect width="588" height="263" fill="url(#insightBg)"/>
+                <ellipse cx="510" cy="34" rx="150" ry="110" fill="#9EB7EE" opacity=".32" filter="url(#insightGlow)"/>
+                <path d="M0 88H588M0 176H588" stroke="#244D9A" stroke-opacity=".05"/>
+                <rect x="44" y="26" width="200" height="210" rx="8" fill="#fff" filter="url(#insightShadow)"/>
+                <rect x="64" y="46" width="74" height="7" rx="3" fill="#244D9A"/>
+                <rect x="64" y="64" width="130" height="4" rx="2" fill="#DCE5F4"/>
+                <path d="M64 82H224" stroke="#E2E9F6"/>
+                <rect x="64" y="96" width="160" height="34" rx="4" fill="#E8EFFF"/>
+                <rect x="74" y="107" width="100" height="4" rx="2" fill="#7E9CFF"/>
+                <rect x="74" y="117" width="70" height="4" rx="2" fill="#B5C5FF"/>
+                <g fill="#D5DFF0"><rect x="64" y="146" width="130" height="4" rx="2"/><rect x="64" y="164" width="104" height="4" rx="2"/><rect x="64" y="182" width="120" height="4" rx="2"/><rect x="64" y="200" width="92" height="4" rx="2"/></g>
+                <g class="diag-check">
+                  <circle cx="196" cy="206" r="17" fill="#EEF3FF"/>
+                  <path d="M189 206l5 5 9-10" fill="none" stroke="#2F5BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <path class="diag-link" d="M244 130H304M304 58V204" stroke="#7E9CFF" stroke-opacity=".55" stroke-width="1.4"/>
+                <path class="diag-link" d="M304 77H338M304 148H338M304 219H338" stroke="#7E9CFF" stroke-opacity=".55" stroke-width="1.4"/>
+                <g class="diag-pills">
+                  <rect x="338" y="58" width="190" height="38" rx="19" fill="#F8FAFF" stroke="#DCE5F4"/><circle cx="354" cy="77" r="3.5" fill="#244D9A"/><rect x="372" y="71" width="108" height="4" rx="2" fill="#5164A1"/><rect x="372" y="81" width="70" height="3" rx="2" fill="#D5DFF0"/>
+                  <rect x="338" y="129" width="190" height="38" rx="19" fill="#F8FAFF" stroke="#DCE5F4"/><circle cx="354" cy="148" r="3.5" fill="#5B45A8"/><rect x="372" y="142" width="96" height="4" rx="2" fill="#5164A1"/><rect x="372" y="152" width="62" height="3" rx="2" fill="#D5DFF0"/>
+                  <rect x="338" y="200" width="190" height="38" rx="19" fill="#F8FAFF" stroke="#DCE5F4"/><circle cx="354" cy="219" r="3.5" fill="#2F6B5E"/><rect x="372" y="213" width="82" height="4" rx="2" fill="#5164A1"/><rect x="372" y="223" width="54" height="3" rx="2" fill="#D5DFF0"/>
+                </g>
+              </svg>
+            </div>
+          </article>
+
+          <article class="craft-row craft-card--analysis" data-spotlight data-reveal style="--reveal-delay: 80ms;">
+            <div class="craft-copy">
+              <span class="craft-index" aria-hidden="true">02</span>
+              <h3>Analysis</h3>
+              <p>교육과정과 출제의 기준, 개별 문제 단위의 분석과 이 문제들이 세트로 묶일 때에 대해서도 분석합니다.</p>
+              <p>각 문제가 세트 안에서 어떤 역할을 맡아야 하는지, 학생의 학습 흐름을 고려해 어떤 배치가 적절한지 모두 분석하여 콘텐츠 제작 과정에 반영합니다.</p>
+            </div>
+            <div class="diagram" aria-hidden="true">
+              <svg viewBox="0 0 588 263" role="presentation">
+                <defs>
+                  <linearGradient id="analysisBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F8FAFF"/><stop offset="1" stop-color="#E9ECFC"/></linearGradient>
+                  <filter id="analysisGlow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="34"/></filter>
+                </defs>
+                <rect width="588" height="263" fill="url(#analysisBg)"/>
+                <ellipse cx="520" cy="42" rx="140" ry="100" fill="#A99DF5" opacity=".28" filter="url(#analysisGlow)"/>
+                <path d="M0 88H588M0 176H588" stroke="#244D9A" stroke-opacity=".05"/>
+                <rect x="44" y="32" width="330" height="198" rx="12" fill="#fff" fill-opacity=".68" stroke="#DCE5F4"/>
+                <rect class="diag-scan" x="118" y="46" width="54" height="170" fill="#7E9CFF" opacity=".12"/>
+                <g>
+                  <rect x="60" y="46" width="54" height="32" rx="5" fill="#5B45A8"/><rect x="120" y="46" width="54" height="32" rx="5" fill="#B5C5FF"/><rect x="180" y="46" width="54" height="32" rx="5" fill="#B5C5FF"/><rect x="240" y="46" width="54" height="32" rx="5" fill="#EEF3FF"/><rect x="300" y="46" width="54" height="32" rx="5" fill="#EEF3FF"/>
+                  <rect x="60" y="88" width="54" height="32" rx="5" fill="#EEF3FF"/><rect x="120" y="88" width="54" height="32" rx="5" fill="#B5C5FF"/><rect x="180" y="88" width="54" height="32" rx="5" fill="#5B45A8"/><rect x="240" y="88" width="54" height="32" rx="5" fill="#EEF3FF"/><rect x="300" y="88" width="54" height="32" rx="5" fill="#B5C5FF"/>
+                  <rect x="60" y="130" width="54" height="32" rx="5" fill="#B5C5FF"/><rect x="120" y="130" width="54" height="32" rx="5" fill="#EEF3FF"/><rect x="180" y="130" width="54" height="32" rx="5" fill="#EEF3FF"/><rect x="240" y="130" width="54" height="32" rx="5" fill="#5B45A8"/><rect x="300" y="130" width="54" height="32" rx="5" fill="#EEF3FF"/>
+                  <rect x="60" y="172" width="54" height="32" rx="5" fill="#EEF3FF"/><rect x="120" y="172" width="54" height="32" rx="5" fill="#EEF3FF"/><rect x="180" y="172" width="54" height="32" rx="5" fill="#B5C5FF"/><rect x="240" y="172" width="54" height="32" rx="5" fill="#EEF3FF"/><rect x="300" y="172" width="54" height="32" rx="5" fill="#EEF3FF"/>
+                </g>
+                <g fill="#244D9A" opacity=".9"><circle cx="87" cy="62" r="4"/><circle cx="147" cy="62" r="4"/><circle cx="207" cy="62" r="4"/><circle cx="147" cy="104" r="4"/><circle cx="207" cy="104" r="4"/><circle cx="327" cy="104" r="4"/><circle cx="87" cy="146" r="4"/><circle cx="267" cy="146" r="4"/><circle cx="207" cy="188" r="4"/></g>
+                <g class="diag-lens">
+                  <circle cx="446" cy="108" r="42" fill="#fff" fill-opacity=".62" stroke="#244D9A" stroke-width="2"/>
+                  <path d="M476 138l34 34" stroke="#244D9A" stroke-width="6" stroke-linecap="round"/>
+                  <path d="M429 108l12 12 23-26" fill="none" stroke="#2F5BFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <path d="M374 220H506" stroke="#7E9CFF" stroke-opacity=".35"/>
+              </svg>
+            </div>
+          </article>
+
+          <article class="craft-row craft-card--workflow" data-spotlight data-reveal style="--reveal-delay: 160ms;">
+            <div class="craft-copy">
+              <span class="craft-index" aria-hidden="true">03</span>
+              <h3>AX Workflow</h3>
+              <p>같은 AI라도, 콘텐츠를 이해한 집단이 쓰면 다릅니다.</p>
+              <p>ASTRA는 교육 콘텐츠를 위한 독자적 AI 기술에 콘텐츠를 깊게 이해한 이들의 암묵지를 담아내어 교육 콘텐츠 업계의 ‘일하는 방식’을 새롭게 정의합니다.</p>
+            </div>
+            <div class="diagram" aria-hidden="true">
+              <svg viewBox="0 0 588 263" role="presentation">
+                <defs>
+                  <linearGradient id="workflowBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F7FCFB"/><stop offset="1" stop-color="#E6F0FA"/></linearGradient>
+                  <filter id="workflowGlow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="34"/></filter>
+                </defs>
+                <rect width="588" height="263" fill="url(#workflowBg)"/>
+                <ellipse cx="500" cy="40" rx="150" ry="100" fill="#77B9AD" opacity=".24" filter="url(#workflowGlow)"/>
+                <path d="M0 88H588M0 176H588" stroke="#244D9A" stroke-opacity=".05"/>
+                <path d="M34 160H554" stroke="#B5C5FF" stroke-opacity=".55" stroke-width="2"/>
+                <g>
+                  <rect x="32" y="82" width="150" height="104" rx="12" fill="#fff" stroke="#DCE5F4"/><rect x="32" y="82" width="150" height="4" fill="#244D9A"/>
+                  <rect x="212" y="82" width="150" height="104" rx="12" fill="#fff" stroke="#DCE5F4"/><rect x="212" y="82" width="150" height="4" fill="#5B45A8"/>
+                  <rect x="392" y="82" width="150" height="104" rx="12" fill="#fff" stroke="#DCE5F4"/><rect x="392" y="82" width="150" height="4" fill="#2F6B5E"/>
+                </g>
+                <g>
+                  <path d="M54 106h24l12 12v38H54z" fill="none" stroke="#244D9A" stroke-width="1.6"/><path d="M78 106v12h12M60 136h24M60 146h24" fill="none" stroke="#244D9A" stroke-width="1.6" stroke-linecap="round"/>
+                  <g class="diag-gear">
+                    <circle cx="287" cy="130" r="12" fill="none" stroke="#5B45A8" stroke-width="1.6"/><path d="M287 112v8M287 140v8M269 130h8M297 130h8M274 117l6 6M304 143l-6-6M300 117l-6 6M280 143l-6-6" stroke="#5B45A8" stroke-width="1.6" stroke-linecap="round"/>
+                  </g>
+                  <path d="M410 106h30l14 14v36H410z" fill="none" stroke="#2F6B5E" stroke-width="1.6"/><path d="M418 134l9 9 18-21" fill="none" stroke="#2F6B5E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <g fill="#5164A1"><rect x="54" y="154" width="96" height="4" rx="2"/><rect x="234" y="154" width="96" height="4" rx="2"/><rect x="414" y="154" width="96" height="4" rx="2"/></g>
+                <g fill="#D5DFF0"><rect x="54" y="166" width="64" height="3" rx="2"/><rect x="234" y="166" width="64" height="3" rx="2"/><rect x="414" y="166" width="64" height="3" rx="2"/></g>
+                <g fill="#7E9CFF"><circle cx="102" cy="154" r="5"/><circle cx="282" cy="154" r="5"/><circle cx="462" cy="154" r="5"/></g>
+                <g class="diag-arrows" fill="none" stroke="#5278FF" stroke-width="2" stroke-linecap="round"><path d="M192 124l10 10-10 10"/><path d="M372 124l10 10-10 10"/></g>
+              </svg>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="process" data-theme="dark" aria-labelledby="process-title">
+      <div class="process-aura" id="process-aura" aria-hidden="true"></div>
+      <div class="shell">
+        <div data-reveal>
+          <span class="pill pill-dark">OUR SERVICE</span>
+          <h2 id="process-title">의뢰에서 납품까지</h2>
+        </div>
+
+        <div class="process-card" data-spotlight data-reveal>
+          <div class="process-tabs" role="tablist" aria-label="제작 단계">
+            <button class="process-tab is-active" id="process-tab-0" type="button" role="tab" aria-selected="true" aria-controls="process-panel" data-step="0"><span aria-hidden="true">01</span> 상담</button>
+            <button class="process-tab" id="process-tab-1" type="button" role="tab" aria-selected="false" aria-controls="process-panel" data-step="1"><span aria-hidden="true">02</span> 제작</button>
+            <button class="process-tab" id="process-tab-2" type="button" role="tab" aria-selected="false" aria-controls="process-panel" data-step="2"><span aria-hidden="true">03</span> 검토·수정</button>
+            <button class="process-tab" id="process-tab-3" type="button" role="tab" aria-selected="false" aria-controls="process-panel" data-step="3"><span aria-hidden="true">04</span> 납품</button>
+          </div>
+
+          <div class="process-rail" aria-hidden="true"><span id="process-progress"></span></div>
+
+          <div class="process-panel" id="process-panel" role="tabpanel" aria-labelledby="process-tab-0">
+            <div class="process-copy" id="process-copy">
+              <p class="process-label" id="process-label">CONSULT</p>
+              <h3 id="process-heading">제작 방향 협의</h3>
+              <p class="process-desc" id="process-desc" hidden></p>
+              <span class="process-accent" aria-hidden="true"></span>
+            </div>
+            <div class="process-visual" id="process-visual" data-step="0" aria-hidden="true">
+              <div class="p-sheet-back"></div>
+              <div class="p-sheet">
+                <span class="p-sheet-bar"></span>
+                <span class="p-sheet-line p-sheet-line--title"></span>
+                <span class="p-sheet-rule"></span>
+                <span class="p-sheet-highlight"><i></i><i></i></span>
+                <span class="p-sheet-line"></span>
+                <span class="p-sheet-line p-sheet-line--short"></span>
+                <span class="p-sheet-line"></span>
+                <span class="p-sheet-line p-sheet-line--short"></span>
+                <span class="p-sheet-check">✓</span>
+              </div>
+              <div class="p-checklist">
+                <span class="p-check is-checked"><i></i><b></b></span>
+                <span class="p-check is-checked"><i></i><b></b></span>
+                <span class="p-check"><i></i><b></b></span>
+                <span class="p-check"><i></i><b></b></span>
+              </div>
+              <span class="p-badge">✓</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   </div>
+   <div class="view view--recruit" data-view="recruit" hidden>
+    <section class="recruit" id="recruit" data-theme="light" aria-labelledby="recruit-title">
+      <div class="shell">
+        <div class="recruit-head" data-reveal>
+          <span class="pill pill-light">RECRUIT</span>
+          <h2 id="recruit-title">ASTRA와 함께 콘텐츠의 기준을 만들 분을 찾습니다</h2>
+          <p class="recruit-sub">수능 수학 콘텐츠를 기획부터 제작·검수까지 잇는 여정에 함께할 동료를 모십니다.</p>
+        </div>
+
+        <div class="recruit-grid">
+          <article class="recruit-card" data-spotlight data-reveal style="--reveal-delay: 0ms;">
+            <div class="recruit-card-top">
+              <span class="recruit-card-index" aria-hidden="true">01</span>
+              <span class="tag tag--open">채용 중</span>
+            </div>
+            <h3>수학 콘텐츠 기획·출제</h3>
+            <p class="recruit-card-desc">시험 목적과 출제 범위를 설계하고, 문항 기획부터 제작·검토 흐름까지 담당합니다. <span class="recruit-card-note">수학 콘텐츠 제작 경력이 있으면 우대합니다.</span></p>
+            <ul class="recruit-meta">
+              <li><span>고용 형태</span><strong>정규직</strong></li>
+              <li><span>근무지</span><strong>서울</strong></li>
+              <li><span>마감</span><strong>상시 채용</strong></li>
+            </ul>
+            <div class="recruit-card-foot">
+              <span class="recruit-team">콘텐츠 기획팀</span>
+              <a class="recruit-link" href="mailto:recruit@astra.example?subject=ASTRA%20%EC%B1%84%EC%9A%A9%20%EB%AC%B8%EC%9D%98">지원 문의 <span class="cta-arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="recruit-card" data-spotlight data-reveal style="--reveal-delay: 80ms;">
+            <div class="recruit-card-top">
+              <span class="recruit-card-index" aria-hidden="true">02</span>
+              <span class="tag tag--open">채용 중</span>
+            </div>
+            <h3>수학 콘텐츠 검토·검수</h3>
+            <p class="recruit-card-desc">제작된 문항의 정확성과 완성도를 검토하고, 납품 전 마지막 품질을 책임집니다.</p>
+            <ul class="recruit-meta">
+              <li><span>고용 형태</span><strong>정규직</strong></li>
+              <li><span>근무지</span><strong>서울</strong></li>
+              <li><span>마감</span><strong>상시 채용</strong></li>
+            </ul>
+            <div class="recruit-card-foot">
+              <span class="recruit-team">콘텐츠 제작팀</span>
+              <a class="recruit-link" href="mailto:recruit@astra.example?subject=ASTRA%20%EC%B1%84%EC%9A%A9%20%EB%AC%B8%EC%9D%98">지원 문의 <span class="cta-arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="recruit-card recruit-card--empty" data-spotlight data-reveal style="--reveal-delay: 160ms;">
+            <div class="recruit-card-top">
+              <span class="recruit-card-index" aria-hidden="true">+</span>
+              <span class="tag tag--soon">상시 모집</span>
+            </div>
+            <h3>열린 포지션 문의</h3>
+            <p class="recruit-card-desc">직접 지원하고 싶은 영역이 있다면, 경력과 관심 분야를 편하게 알려 주세요.</p>
+            <ul class="recruit-meta">
+              <li><span>고용 형태</span><strong>협의</strong></li>
+              <li><span>근무지</span><strong>서울</strong></li>
+              <li><span>마감</span><strong>상시 접수</strong></li>
+            </ul>
+            <div class="recruit-card-foot">
+              <span class="recruit-team">ASTRA</span>
+              <a class="recruit-link" href="mailto:recruit@astra.example?subject=ASTRA%20%EC%B1%84%EC%9A%A9%20%EB%AC%B8%EC%9D%98">지원 문의 <span class="cta-arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+   </div>
+   <div class="view view--notice" data-view="notice" hidden>
+    <section class="notice" id="notice" data-theme="dark" aria-labelledby="notice-title">
+      <div class="notice-aura" aria-hidden="true"></div>
+      <div class="shell">
+        <div class="notice-head" data-reveal>
+          <span class="pill pill-dark">NOTICE</span>
+          <h2 id="notice-title">ASTRA의 소식과 공지</h2>
+          <p class="notice-sub">새로운 소식을 가장 먼저 확인하세요.</p>
+        </div>
+
+        <div class="notice-panel" data-spotlight data-reveal>
+          <div class="notice-tabs" role="tablist" aria-label="공지 분류">
+            <button class="notice-tab is-active" id="notice-tab-0" type="button" role="tab" aria-selected="true" aria-controls="notice-panel" data-notice="all"><span class="notice-tab-count" aria-hidden="true">4</span> 전체</button>
+            <button class="notice-tab" id="notice-tab-1" type="button" role="tab" aria-selected="false" aria-controls="notice-panel" data-notice="recruit"><span class="notice-tab-count" aria-hidden="true">2</span> 채용</button>
+            <button class="notice-tab" id="notice-tab-2" type="button" role="tab" aria-selected="false" aria-controls="notice-panel" data-notice="service"><span class="notice-tab-count" aria-hidden="true">2</span> 서비스</button>
+          </div>
+
+          <div class="notice-body" id="notice-panel" role="tabpanel" aria-labelledby="notice-tab-0">
+            <p class="notice-result" role="status" aria-live="polite">전체 공지 4건</p>
+            <ul class="notice-list">
+              <li>
+                <button class="notice-row" type="button" data-category="recruit" aria-expanded="false" aria-controls="notice-detail-1" id="notice-btn-1">
+                  <span class="notice-row-date"><time datetime="2026-12-07">2026.12.07</time></span>
+                  <span class="notice-row-main">
+                    <span class="tag tag--recruit">채용</span>
+                    <span class="notice-row-title">ASTRA 콘텐츠팀 상시 채용 안내</span>
+                  </span>
+                  <span class="notice-row-arrow" aria-hidden="true">↗</span>
+                </button>
+                <div class="notice-detail" id="notice-detail-1" role="region" aria-labelledby="notice-btn-1" hidden>
+                  <p class="notice-detail-meta">2026.12.07 · 채용</p>
+                  <p>ASTRA 콘텐츠팀에서 수학 콘텐츠 기획·출제와 검토·검수 담당자를 상시 모집합니다. 자세한 포지션과 근무 조건은 Recruit 페이지에서 확인하실 수 있습니다.</p>
+                  <p><a href="#recruit" data-view-link="recruit">Recruit에서 채용 공고 보기 ↗</a></p>
+                </div>
+              </li>
+              <li>
+                <button class="notice-row" type="button" data-category="service" aria-expanded="false" aria-controls="notice-detail-2" id="notice-btn-2">
+                  <span class="notice-row-date"><time datetime="2026-11-24">2026.11.24</time></span>
+                  <span class="notice-row-main">
+                    <span class="tag tag--service">서비스</span>
+                    <span class="notice-row-title">의뢰에서 납품까지, 제작 프로세스 안내</span>
+                  </span>
+                  <span class="notice-row-arrow" aria-hidden="true">↗</span>
+                </button>
+                <div class="notice-detail" id="notice-detail-2" role="region" aria-labelledby="notice-btn-2" hidden>
+                  <p class="notice-detail-meta">2026.11.24 · 서비스</p>
+                  <p>ASTRA의 제작 과정은 상담(제작 방향 협의) → 제작(개별 문항 출제 및 콘텐츠 구성) → 검토·수정(전담 검수진의 집중 검수) → 납품(한글 파일 및 PDF 조판, 저작권·문항 라이선스 이전) 순서로 진행됩니다.</p>
+                  <p><a href="#process">제작 프로세스 자세히 보기 ↗</a></p>
+                </div>
+              </li>
+              <li>
+                <button class="notice-row" type="button" data-category="recruit" aria-expanded="false" aria-controls="notice-detail-3" id="notice-btn-3">
+                  <span class="notice-row-date"><time datetime="2026-11-10">2026.11.10</time></span>
+                  <span class="notice-row-main">
+                    <span class="tag tag--recruit">채용</span>
+                    <span class="notice-row-title">수학 콘텐츠 제작 동료 모집</span>
+                  </span>
+                  <span class="notice-row-arrow" aria-hidden="true">↗</span>
+                </button>
+                <div class="notice-detail" id="notice-detail-3" role="region" aria-labelledby="notice-btn-3" hidden>
+                  <p class="notice-detail-meta">2026.11.10 · 채용</p>
+                  <p>수능 수학 콘텐츠를 기획부터 제작·검수까지 함께 만들어 갈 동료를 모십니다. 경력과 관심 분야를 편하게 알려 주세요.</p>
+                  <p><a href="#recruit" data-view-link="recruit">Recruit에서 채용 공고 보기 ↗</a></p>
+                </div>
+              </li>
+              <li>
+                <button class="notice-row" type="button" data-category="service" aria-expanded="false" aria-controls="notice-detail-4" id="notice-btn-4">
+                  <span class="notice-row-date"><time datetime="2026-10-27">2026.10.27</time></span>
+                  <span class="notice-row-main">
+                    <span class="tag tag--service">서비스</span>
+                    <span class="notice-row-title">샘플 모의고사 제공 안내</span>
+                  </span>
+                  <span class="notice-row-arrow" aria-hidden="true">↗</span>
+                </button>
+                <div class="notice-detail" id="notice-detail-4" role="region" aria-labelledby="notice-btn-4" hidden>
+                  <p class="notice-detail-meta">2026.10.27 · 서비스</p>
+                  <p>제작 문의를 남겨 주시면 ASTRA의 샘플 모의고사를 보내드립니다. 문항 구성과 난이도 흐름을 직접 확인해 보실 수 있습니다.</p>
+                  <p><a href="#contact">샘플 모의고사 요청하기 ↗</a></p>
+                </div>
+              </li>
+            </ul>
+            <p class="notice-empty" hidden>해당 분류의 공지가 없습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+   </div>
+
+   <div class="view view--service-contact is-active" data-view="service-contact">
+    <section class="contact" id="contact" data-theme="dark" aria-labelledby="contact-title">
+      <div class="shell">
+        <div class="contact-banner" data-spotlight data-reveal>
+          <span class="pill pill-dark">CONTACT</span>
+          <h2 id="contact-title">필요한 콘텐츠 제작,<br>ASTRA에 맡겨주세요</h2>
+          <p>제작 목적과 필요한 범위를 알려 주세요. <br class="desktop-break">문의 시 ASTRA의 샘플 모의고사를 보내드립니다.</p>
+          <form class="contact-form" id="contact-form" action="mailto:contact@astra.example" method="post" enctype="text/plain" novalidate>
+            <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
+            <div class="form-row">
+              <div class="field">
+                <label for="field-name">담당자명 <span class="req" aria-hidden="true">*</span></label>
+                <input id="field-name" name="담당자명" type="text" autocomplete="name" placeholder="홍길동" required>
+              </div>
+              <div class="field">
+                <label for="field-email">이메일 <span class="req" aria-hidden="true">*</span></label>
+                <input id="field-email" name="이메일" type="email" autocomplete="email" placeholder="name@company.co.kr" required aria-describedby="email-error">
+                <p class="field-error" id="email-error" hidden>올바른 이메일 형식을 입력해 주세요.</p>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="field-org">소속 / 회사명</label>
+                <input id="field-org" name="소속" type="text" autocomplete="organization" placeholder="학원 · 출판사 · 기관명">
+              </div>
+              <div class="field">
+                <label for="field-type">문의 유형</label>
+                <select id="field-type" name="문의 유형">
+                  <option>문항 출제 · 제작</option>
+                  <option>모의고사 세트 제작</option>
+                  <option>검수 · 검토</option>
+                  <option>샘플 모의고사 요청</option>
+                  <option>기타</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="field-message">제작 목적과 필요한 범위 <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="field-message" name="문의 내용" rows="5" placeholder="시험 목적, 대상, 분량, 희망 일정 등을 알려 주시면 제작 방향 협의에 도움이 됩니다." required aria-describedby="message-error"></textarea>
+              <p class="field-error" id="message-error" hidden>문의 내용을 입력해 주세요.</p>
+            </div>
+            <p class="form-note">제출하시면 작성하신 내용이 담긴 메일 앱이 열립니다. 개인정보는 문의 응대 목적으로만 사용합니다.</p>
+            <button class="btn btn-white" type="submit">제작 문의 보내기 <span class="cta-arrow" aria-hidden="true">↗</span></button>
+          </form>
+        </div>
+      </div>
+    </section>
+   </div>
+  </main>
+
+  <footer class="site-footer" data-theme="dark">
+    <div class="shell">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo"><img src="assets/logo.svg" alt="ASTRA" width="121" height="29"></span>
+          <p>수능 수학 콘텐츠를 기획하고 제작합니다.</p>
+          <p class="footer-company">
+            ASTRA · 수능 수학 콘텐츠 기획 · 출제 · 검수 · 납품<br>
+            문의 <a class="footer-mail" href="mailto:contact@astra.example">contact@astra.example</a>
+          </p>
+        </div>
+        <a class="footer-cta" href="#contact">제작 문의 <span class="cta-arrow" aria-hidden="true">↗</span></a>
+      </div>
+      <nav class="footer-nav" aria-label="바닥글 빠른 이동">
+        <a href="#hero" data-view-link="service">Our Service</a>
+        <a href="#recruit" data-view-link="recruit">Recruit</a>
+        <a href="#notice" data-view-link="notice">Notice</a>
+        <a href="#contact">제작 문의</a>
+      </nav>
+      <div class="footer-rule"></div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© <span id="footer-year">2026</span> ASTRA. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="맨 위로 이동" hidden>
+    <span aria-hidden="true">↑</span>
+  </button>
+
+  <script src="app.js"></script>
+  <script src="enhancements.js" defer></script>
+</body>
+</html>

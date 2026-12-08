@@ -1,0 +1,13 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local servers and logs
+*.log
+
+# Dependencies / build output (static site — none expected)
+node_modules/
+dist/
+.next/
