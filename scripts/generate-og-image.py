@@ -156,47 +156,64 @@ def main() -> None:
 
     draw_logo(draw, 1010, 315, 2.2)
 
-    # Eyebrow: "ASTRA / 수능 수학 콘텐츠 제작" with wide letter tracking.
-    # Korean part uses the regular Korean font; Latin part the regular Latin font.
-    eyebrow_font = load_font(LATIN_REGULAR + KR_REGULAR, 24)
-    # "ASTRA / " in Latin, then Korean. Track the whole line loosely.
+    # --- Text block: smaller type, wider tracking, generous line spacing ---
+    LEFT = 90
+    label_font = load_font(KR_REGULAR, 21)
+    headline_font = load_font(KR_BOLD, 52)
+    astra_font = load_font(LATIN_BOLD, 72)
+    sub_font = load_font(KR_REGULAR, 24)
+    tag_font = load_font(SERIF_ITALIC, 34)
+
+    def baseline(top: float, font, sample: str) -> float:
+        bbox = draw.textbbox((0, 0), sample, font=font, anchor="ls")
+        return top - bbox[1]
+
+    def draw_tracked(xy, text, font, fill, tracking):
+        x0, y0 = xy
+        for ch in text:
+            draw.text((x0, y0), ch, font=font, fill=fill)
+            x0 += draw.textlength(ch, font=font) + tracking
+
+    # Eyebrow: "ASTRA / 수능 수학 콘텐츠 제작" (Latin + Korean, tracked out)
+    eyebrow_top = 118
+    eyebrow_base = baseline(eyebrow_top, label_font, "수")
+    eyebrow_latin = load_font(LATIN_REGULAR, 21)
     label_latin = "ASTRA / "
     label_kr = "수능 수학 콘텐츠 제작"
-    x = 80
-    eyebrow_y = 150
-    _, eyebrow_top = text_top(draw, (x, eyebrow_y), "A", eyebrow_font)
+    x = LEFT
     for ch in label_latin:
-        draw.text((x, eyebrow_top), ch, font=eyebrow_font, fill=(205, 219, 255))
-        x += draw.textlength(ch, font=eyebrow_font) + 6
-    kr_font_small = load_font(KR_REGULAR, 24)
+        draw.text((x, eyebrow_base), ch, font=eyebrow_latin, fill=(205, 219, 255), anchor="ls")
+        x += draw.textlength(ch, font=eyebrow_latin) + 8
     for ch in label_kr:
-        draw.text((x, eyebrow_top), ch, font=kr_font_small, fill=(205, 219, 255))
-        x += draw.textlength(ch, font=kr_font_small) + 6
+        draw.text((x, eyebrow_base), ch, font=label_font, fill=(205, 219, 255), anchor="ls")
+        x += draw.textlength(ch, font=label_font) + 8
 
-    # Headline (Korean, bold)
-    headline_font = load_font(KR_BOLD, 60)
+    # Headline (Korean, bold) — comfortable gap below the eyebrow
     headline = "수학 콘텐츠의 새로운 기준,"
-    _, headline_top = text_top(draw, (80, 250), headline, headline_font)
-    draw.text((80, headline_top), headline, font=headline_font, fill=(255, 255, 255))
+    headline_top = 168
+    headline_base = baseline(headline_top, headline_font, headline)
+    draw.text((LEFT, headline_base), headline, font=headline_font, fill=(255, 255, 255), anchor="ls")
 
-    # "ASTRA" with horizontal gradient fill
-    astra_font = load_font(LATIN_BOLD, 84)
+    # "ASTRA" with horizontal gradient fill, clear space below the headline
     accent_stops = [(0.0, (255, 255, 255)), (0.55, (188, 210, 255)), (1.0, (138, 228, 255))]
-    _, astra_top = text_top(draw, (80, 350), "ASTRA", astra_font)
-    mask, gradient, pos = horizontal_gradient_text(draw, (80, astra_top), "ASTRA", astra_font, accent_stops)
+    astra_top = 238
+    astra_base = baseline(astra_top, astra_font, "ASTRA")
+    mask, gradient, pos = horizontal_gradient_text(draw, (LEFT, astra_base), "ASTRA", astra_font, accent_stops)
     img.paste(gradient, pos, mask)
     draw = ImageDraw.Draw(img)
 
-    # Subtitle (Korean, regular)
-    sub_font = load_font(KR_REGULAR, 28)
-    subtitle = "기획 · 출제 · 검수 · 납품까지 하나의 흐름으로 제작합니다."
-    _, sub_top = text_top(draw, (80, 430), subtitle, sub_font)
-    draw.text((80, sub_top), subtitle, font=sub_font, fill=(194, 209, 242))
+    # Subtitle (Korean, regular) — two short lines, relaxed line height
+    subtitle_lines = ["기획 · 출제 · 검수 · 납품까지", "하나의 흐름으로 제작합니다."]
+    sub_top = 368
+    line_h = 38
+    for i, line in enumerate(subtitle_lines):
+        sub_base = baseline(sub_top + i * line_h, sub_font, line)
+        draw.text((LEFT, sub_base), line, font=sub_font, fill=(194, 209, 242), anchor="ls")
 
     # Tagline (Latin italic serif)
-    tag_font = load_font(SERIF_ITALIC, 42)
-    _, tag_top = text_top(draw, (80, 545), "Be the next, ad astra", tag_font)
-    draw.text((80, tag_top), "Be the next, ad astra", font=tag_font, fill=(138, 228, 255))
+    tag_top = 478
+    tag_base = baseline(tag_top, tag_font, "Be the next, ad astra")
+    draw.text((LEFT, tag_base), "Be the next, ad astra", font=tag_font, fill=(138, 228, 255), anchor="ls")
 
     img.convert("RGB").save(OUTPUT, format="PNG", optimize=True)
     print(f"Wrote {OUTPUT} ({WIDTH}x{HEIGHT})")
