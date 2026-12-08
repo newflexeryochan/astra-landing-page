@@ -1,6 +1,6 @@
 # ASTRA Landing
 
-ASTRA 수능 수학 콘텐츠 제작 랜딩페이지입니다. 정적 사이트로, 별도 빌드 없이 배포할 수 있습니다.
+ASTRA 수능 수학 콘텐츠 제작 랜딩페이지입니다. 빌드 단계가 없는 정적 사이트로, Vercel에 그대로 배포할 수 있습니다.
 
 ## 구성
 
@@ -10,6 +10,8 @@ ASTRA 수능 수학 콘텐츠 제작 랜딩페이지입니다. 정적 사이트�
 - `app.js` — 헤더 상태, 모바일 메뉴, 비전 흐름, Process 탭, Notice 필터, 뷰 전환
 - `enhancements.js` — 뷰별 제목, 문의 폼 검증 및 메일 연결, Notice 펼침, 맨 위로 버튼
 - `assets/` — ASTRA 로고와 Instrument Serif Italic 폰트
+- `vercel.json` — 보안 헤더, 정적 자산 캐시, clean URL 설정
+- `og-image.svg`, `robots.txt`, `sitemap.xml` — 공유 미리보기와 검색 색인용 파일
 
 ## 로컬 확인
 
@@ -18,6 +20,15 @@ python -m http.server 4173
 ```
 
 브라우저에서 `http://localhost:4173`을 엽니다.
+
+## Vercel 배포
+
+1. 이 저장소를 GitHub에 푸시합니다.
+2. Vercel에서 저장소를 Import Project로 불러옵니다.
+3. Framework Preset은 **Other**로 두고, Build Command와 Output Directory는 비워 둡니다.
+4. 배포 후 발급된 도메인(예: `astra.vercel.app`)을 `sitemap.xml`의 `https://astra.example` 자리와 `robots.txt`에 맞춰 바꿉니다.
+
+프레임워크 없이 루트의 정적 파일을 서빙하므로 별도 설정이 필요 없습니다. `vercel.json`이 보안 헤더와 캐시만 담당합니다.
 
 ## 동작
 
@@ -32,7 +43,7 @@ python -m http.server 4173
 
 - 문의 메일 주소(`contact@astra.example`)를 실제 주소로 교체하세요.
 - 지원 문의 메일 주소(`recruit@astra.example`)를 실제 주소로 교체하세요.
-- 공유 이미지(`og:image`)를 실제 대표 이미지로 교체하면 링크 미리보기가 완성됩니다.
+- 발급 도메인으로 `sitemap.xml`의 `https://astra.example`를 교체하세요.
 
 ## 기준
 

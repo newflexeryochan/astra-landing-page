@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="ASTRA 수능 수학 콘텐츠 제작">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#040b1a"/>
+      <stop offset="0.55" stop-color="#071634"/>
+      <stop offset="1" stop-color="#1d448f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#bcd2ff"/>
+      <stop offset="1" stop-color="#8ae4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g fill="none" stroke="#9eb7ee" stroke-opacity="0.28">
+    <circle cx="1010" cy="315" r="190"/>
+    <circle cx="1010" cy="315" r="150"/>
+    <circle cx="1010" cy="315" r="110"/>
+  </g>
+  <g transform="translate(1010 315) scale(2.2)" fill="#ffffff">
+    <path d="M3.5 5.7L5.4 3.8H20.3L28.1 15.4L24.0 20.5L17.6 11.3H11.1V21.1H3.5V5.7Z"/>
+    <path d="M28.9 26.8L27.0 28.6H12.2L4.3 17.0L8.4 11.9L14.9 21.1H21.3V11.3H28.9V26.8Z" fill="#9eb7ee"/>
+  </g>
+  <text x="80" y="150" fill="#cddbff" font-family="Inter, Arial, sans-serif" font-size="24" letter-spacing="6">ASTRA / 수능 수학 콘텐츠 제작</text>
+  <text x="80" y="250" fill="#ffffff" font-family="'Noto Sans KR', Arial, sans-serif" font-size="72" font-weight="700">수학 콘텐츠의 새로운 기준,</text>
+  <text x="80" y="335" fill="url(#accent)" font-family="Inter, Arial, sans-serif" font-size="84" font-weight="700">ASTRA</text>
+  <text x="80" y="430" fill="#c2d1f2" font-family="'Noto Sans KR', Arial, sans-serif" font-size="28">기획 · 출제 · 검수 · 납품까지 하나의 흐름으로 제작합니다.</text>
+  <text x="80" y="545" fill="#8ae4ff" font-family="Georgia, serif" font-style="italic" font-size="42">Be the next, ad astra</text>
+</svg>
